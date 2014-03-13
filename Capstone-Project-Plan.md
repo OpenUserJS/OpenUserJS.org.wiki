@@ -23,19 +23,19 @@ This project will require machines for each developer’s use. Because the proje
 * Implement markdown functionality to user input text editing
 * Create functionality to search for scripts with auto-complete and suggestion
 * Add ability for users to flag user-created content as malicious or spam
-* Functionality for users to review scripts and upvote/downvote 
-* Add a high-quality script issues tracker
+* Functionality for users to review scripts and upvote/downvote
+* Create Graveyard: place to store “deleted” scripts and content
+* Create the Toolbox: storage space for script libraries to be used by authors
 
 ## [Milestone 3](https://github.com/OpenUserJs/OpenUserJS.org/issues?milestone=3&state=open) - Target Completion Date: 30 Apr 2014
-* Create Graveyard: place to store “deleted” scripts and content
 * Enable forking functionality for other script authors
 * User-script sandbox for initial detection of potentially malicious scripts
-* Create the Toolbox: storage space for script libraries to be used by authors
 * Create administrator nomination page
 * Enable authors to create a group and assign groups to their user-scripts
 * Enable authors to collaborate by allowing other users to work on their scripts
 * Create The Garage: a place for authors to request aid from other authors
 * Create Beggar’s Corner: a place for users to request scripts
+* Add a high-quality script issues tracker
 
 # Monitoring and Reporting Mechanisms
 Git will be used for version control. GitHub issues will be used to coordinate work by assigning issues to team members and milestones will be used to track overall project progress. Documents will be initially created and shared using Google Drive, but finished documents will be stored and updated as pages in the GitHub wiki for the project.
