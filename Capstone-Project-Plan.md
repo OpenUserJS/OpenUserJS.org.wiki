@@ -12,7 +12,6 @@ This project will require machines for each developer’s use. Because the proje
 
 # Project Tasks & Schedule
 ## [Milestone 1](https://github.com/OpenUserJs/OpenUserJS.org/issues?milestone=1&state=open) - Target Completion Date: 12 Mar 2014
-* Open-source license management system for script authors
 * Presentation of highlighted scripts on OpenUserJS home page
 * Create user profile functionality and management tools
 * Create area and functionality for managing user settings
