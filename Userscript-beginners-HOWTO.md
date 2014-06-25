@@ -1,0 +1,30 @@
+# Userscript HOWTO
+
+These pages are a work in progress, but are intended to help users with no previous knowledge understand how to install and use userscripts on their computer.
+
+## What is a Userscript?
+
+Userscripts are add-ons for web browsers that change web pages as they are loaded.  They give users the power to make websites do what they want them to, rather than what was originally intended.
+
+Useful tasks like improving layout, fixing bugs, automating common tasks and adding new functions can all be done by userscripts. More complicated userscripts can create mash-ups by combining information from different websites or embedding new data into a web page, e.g. to add reviews or price comparisons to a shopping website.
+
+## How do I use a userscript?
+
+This depends on which web browser you use. Some browsers can run userscripts without needing any other software to be installed.  Others need a special add-on or extension to be installed first.  These extensions help simplify management tasks like installing, removing and updating userscripts.  The original userscript manager was Greasemonkey for the Firefox browser, so you may often hear userscripts referred to as Greasemonkey scripts.  To find out how to get going, look at the options for your browser in the table below.
+
+## What are the risks?
+
+You should be aware of privacy issues when using userscripts, and should not install them from sources you do not trust.  Userscripts can carry out actions on your behalf and can potentially access any information on a website you have access to, or that you enter into a website. They are often permitted to carry out functions that scripts on normal websites cannot, such as storing information on your computer and sharing it between website.  Badly written userscripts could potentially also be exploited by malicious websites.
+
+To reduce security risks, most userscript managers let you control which websites a userscript can access and whether it can operate on secure (https) websites or local files on your computer. On OpenUserJS, the source code of every userscript is available to be examined, so that other programmers can see whether or not there is any malicious code or dangerous bugs.
+
+## How do I get going?
+
+Find your web browser in the table below, and follow the links to find out the options for making userscripts work on your system.
+
+Web browser                  | Installation Method
+-----------------------------|--------------------------------------------
+[[Firefox]]                  | [[Greasemonkey | Greasemonkey for Firefox]]
+[[Opera Classic]] (v8 - v12) | [[ Native installation | Native Opera ]]
+[[Chrome]]                   | [[ Tampermonkey | Tampermonkey for Chrome ]]
+[[Chrome]]                   | [[ Native installation | Native Chrome ]]
