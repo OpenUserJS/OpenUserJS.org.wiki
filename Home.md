@@ -1,1 +1,1 @@
-Welcome to the ![OpenUserJS.org](https://github.com/OpenUserJs/OpenUserJS.org/wikiimages/favicon.ico) OpenUserJS.org wiki!
+Welcome to the ![OpenUserJS.org](Welcome to the ![OpenUserJS.org](https://raw.githubusercontent.com/wiki/OpenUserJS.org/images/favicon.ico) OpenUserJS.org wiki!) OpenUserJS.org wiki!
