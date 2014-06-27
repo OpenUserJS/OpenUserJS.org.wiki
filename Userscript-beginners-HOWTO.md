@@ -10,7 +10,7 @@ Useful tasks like improving layout, fixing bugs, automating common tasks and add
 
 ## How do I use a userscript?
 
-This depends on which web browser you use. Some browsers can run userscripts without needing any other software to be installed.  Others need a special add-on or extension to be installed first.  These extensions help simplify management tasks like installing, removing and updating userscripts.  The original userscript manager was Greasemonkey for the Firefox browser, so you may often hear userscripts referred to as Greasemonkey scripts.  To find out how to get going, look at the options for your browser in the table below.
+It requires the installation of an extension specific to your browser. These extensions help simplify management tasks like installing, removing and updating userscripts.  The original userscript manager was Greasemonkey for the Firefox browser, so you may often hear userscripts referred to as Greasemonkey scripts.  To find out how to get going, look at the options for your browser in the table below.
 
 ## What are the risks?
 
@@ -20,11 +20,11 @@ To reduce security risks, most userscript managers let you control which website
 
 ## How do I get going?
 
-Find your web browser in the table below, and follow the links to find out the options for making userscripts work on your system.
+Find your web browser in the table below, and follow the links to find out the options for making userscripts work on your computer.
 
 Web browser                  | Installation Method
 -----------------------------|--------------------------------------------
 [[Firefox]]                  | [[Greasemonkey | Greasemonkey for Firefox]]
-[[Opera Classic]] (v8 - v12) | [[ Native installation | Native Opera ]]
 [[Chrome]]                   | [[ Tampermonkey | Tampermonkey for Chrome ]]
-[[Chrome]]                   | [[ Native installation | Native Chrome ]]
+[[Opera Classic]] (v8 - v12) | [[ Violentmonkey | Violentmonkey for Opera ]]
+[[Opera]]                    | [[ Tampermonkey | Tampermonkey for Chrome ]]
