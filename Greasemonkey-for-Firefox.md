@@ -10,7 +10,9 @@ From the Greasemonkey page on AMO, click the green "+ Add to Firefox" button to 
 
 ## Installing Userscripts
 
-Once Greasemonkey is installed, installing userscripts from [OpenUserJS.org](https://openuserjs.org/) is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page.  Greasemonkey will display a screen showing you the source code of the userscript. At the top, there should be a prompt asking you whether to install it. Click "Install script", and a confirmation dialog box will pop up, showing you details about the script and the websites it can access. Click "Install" if you want to go ahead.
+Once Greasemonkey is installed, installing userscripts from [OpenUserJS.org](https://openuserjs.org/) is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page. A confirmation dialog box should pop up, showing you details about the script and the websites it can access. Click "Install" if you want to go ahead, and you should get a confirmation that the script has been installed.
+
+Sometimes, Greasemonkey shows you the source code of the userscript, rather than popping up the installation dialog straight away. At the top, there should be a prompt asking you whether to install it. Click "Install script", and you should get the installation dialog as normal.
 
 Installing userscripts from other sources is a similar process. You just need to find the installation link for the script. This will be a button or link to a file with a name that ends ".user.js"
 
