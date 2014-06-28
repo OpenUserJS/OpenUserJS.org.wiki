@@ -1,24 +1,24 @@
 # Tampermonkey for Chrome
 
-Tampermonkey is a userscript manager for Chrome and other similar web browsers. It is written by Jan Biniok. There is also an [[Android version | Tampermonkey for Android]].
+Tampermonkey is a userscript manager for Chrome and other similar web browsers, written by Jan Biniok. There is also an [[Android version | Tampermonkey for Android]].
 
 ## Installing Tampermonkey
 
-To get userscripts going with the desktop version of Tampermonkey, first you have to install the Tampermonkey extension from the [Chrome Web Store](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). The version in the store works with recent versions of Chrome (v22 or newer, which are based on the Blink rendering enginer). If you have to use an older version of Chrome, you may be able to get a compatible extension from [Tampermonkey.net](http://tampermonkey.net/).
+To get userscripts going with the desktop version of Tampermonkey, first you have to install it from the [Chrome Web Store](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). The version in the store works with recent versions of Chrome (v22 or newer, which are based on the Blink rendering engine). If you have to use an older version of Chrome, you may be able to get a compatible extension from [Tampermonkey.net](http://tampermonkey.net/).
 
-From the Tampermonkey page in the Chrome Store, click the blue "+ FREE" button to install the extension. Chrome will ask you to confirm the extension. Click "Add". Once Tampermonkey has finished installing, you should see a confirmation page on the Tampermonkey website, and a pop-up confirming that Tampermonkey has been added to Chrome. This should point to a new Tampermonkey icon at the top of the Chrome window, next to the Omnibox.
+From the Tampermonkey page in the Chrome Store, click the blue "+ FREE" button to install the extension. Chrome will ask you to confirm the extension. Click "Add". Once Tampermonkey has finished installing, you should see a confirmation page from the Tampermonkey website and a pop-up confirming that Tampermonkey has been added to Chrome. This should point to a new Tampermonkey icon at the top of the Chrome window, next to the Omnibox.
 
 ## Installing Userscripts
 
 Once Tampermonkey is installed, installing userscripts from [OpenUserJS.org](https://openuserjs.org/) is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page.  Tampermonkey will display a screen showing you where the userscript has come from, what websites it can access, its source code, and a warning to only install scripts from sources that you trust. If you do want to install the script, click the "Install" button, otherwise click "Cancel".
 
-Installing userscripts from sources other than OpenUserJS.org is a similar process. You just need to find the installation link for the script. This will be a button or link to a file with a name that ends ".user.js"
+Installing userscripts from other sources is a similar process. You just need to find the installation link for the script. This will be a button or link to a file with a name that ends ".user.js"
 
 ## Managing Userscripts
 
-Clicking on the Tampermonkey icon at any time will pop up a menu that shows you what userscripts are running on the website you are looking at. It also lets you check for updated scripts (it also does automatic checks daily by default), and open the Tampermonkey Dashboard.
+Clicking on the Tampermonkey icon at any time will pop up a menu that shows you what userscripts are running on the website you are looking at. It also lets you check for updated scripts (it does daily automatic checks by default), and open the Tampermonkey Dashboard.
 
-In the Dashboard, the "Installed scripts" tab is the main place to manage your userscripts. The numbered circle to the left of each script shows you the order they run in, and whether they are enabled (green) or disabled (red) - click it to toggle the status. You can also uninstall userscipts (trash can icon), or check for new updates by clicking on the last updated date.
+In the Dashboard, the "Installed scripts" tab is the main place to manage your userscripts. The numbered circle to the left of each script shows you the order they run in, and whether they are enabled (green) or disabled (red) - click it to toggle the status. You can also uninstall userscipts (trash can icon), or check for new updates (click the "last updated" date).
 
 ## Trouble shooting
 
