@@ -6,6 +6,8 @@ Tampermonkey is a userscript manager for Chrome and other similar web browsers, 
 
 To get userscripts going with the desktop version of Tampermonkey, first you have to install it from the [Chrome Web Store](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). The version in the store works with recent versions of Chrome (v22 or newer, which are based on the Blink rendering engine). If you have to use an older version of Chrome, you may be able to get a compatible extension from [Tampermonkey.net](http://tampermonkey.net/).
 
+![Screenshot of Tampermonkey page in Chrome Web Store](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey1.png)
+
 From the Tampermonkey page in the Chrome Store, click the blue "+ FREE" button to install the extension. Chrome will ask you to confirm the extension. Click "Add". Once Tampermonkey has finished installing, you should see a confirmation page from the Tampermonkey website and a pop-up confirming that Tampermonkey has been added to Chrome. This should point to a new Tampermonkey icon at the top of the Chrome window, next to the Omnibox.
 
 ## Installing Userscripts
