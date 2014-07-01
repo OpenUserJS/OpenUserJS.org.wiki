@@ -5,7 +5,7 @@ Tampermonkey is a userscript manager for Opera and other similar web browsers, w
 
 ## Installing Tampermonkey
 
-To get userscripts going with the Opera version of Tampermonkey, first you have to install it from the [Opera Add-ons website](https://addons.opera.com/en/extensions/details/tampermonkey-beta/). It works with recent versions of Opera (v15 or newer, which are based on the Blink rendering engine). If you have to use an older version of Opera, you probably need to use [Violent Monkey | Violentmonkey for Opera]] instead of Tampermonkey.
+To get userscripts going with the Opera version of Tampermonkey, first you have to install it from the [Opera Add-ons website](https://addons.opera.com/en/extensions/details/tampermonkey-beta/). It works with recent versions of Opera (v15 or newer, which are based on the Blink rendering engine). If you have to use an older version of Opera, you probably need to use [[Violent Monkey | Violentmonkey for Opera]] instead of Tampermonkey.
 
 ![Screenshot of Tampermonkey page in Opera Add-ons](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_op1.png "Tampermonkey in the Opera Add-ons website")
 
@@ -39,7 +39,7 @@ In the Dashboard, the "Installed scripts" tab is the main place to manage your u
 
 If you think a userscript is causing problems, the easiest way to check is to switch off Tampermonkey, reload the web page, and see if the symptoms go away. You can do this by clicking on the Tampermonkey icon then clicking "Enabled"; the tick icon should change to a cross. If it looks like a script problem and you have more than one script running on a web page, you can disable all in Tampermonkey's dashboard then re-enable them one by one, until you find the culprit. Remember to reload the web page each time - userscripts normally only run when a web page loads.
 
-Sometimes, when you use more than one userscript on the same web page, they need to run in a particular order. You can change the order using the Tampermonkey dashboard. In the "Sort order" column, click on the 'three lines' icon for the script you want to move, move the mouse up or down to change the order, then click again.
+Sometimes, when you use more than one userscript on the same web page, they need to run in a particular order. You can change the order using the Tampermonkey dashboard. In the "Sort order" column, click on the triple-line icon for the script you want to move, move the mouse up or down to change the order, then click again.
 
 ## More...
 
