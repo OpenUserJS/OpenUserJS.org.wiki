@@ -1,7 +1,7 @@
 # Tampermonkey for Chrome
 ![Tampermonkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey")
 
-Tampermonkey is a userscript manager for Chrome and other similar web browsers, written by Jan Biniok. There is also an [[Android version | Tampermonkey for Android]].
+Tampermonkey is a userscript manager for [[Chrome]] and other similar web browsers, written by Jan Biniok. There are also versions for [[Opera | Tampermonkey for Opera]] and [[Android | Tampermonkey for Android]].
 
 ## Installing Tampermonkey
 
@@ -48,4 +48,6 @@ Sometimes, when you use more than one userscript on the same web page, they need
 ## More...
 
 * [Get Tampermonkey from the Chrome Web Store](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+* [[Tampermonkey for Opera]]
+* [[Tampermonkey for Android]]
 * [Tampermonkey.net](http://tampermonkey.net/) - documentation, discussion and downloads for other versions of Tampermonkey.
