@@ -1,5 +1,5 @@
 # Greasemonkey for Firefox
-![Greasemonkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey_icon.png "Greasemonkey")
+![Greasemonkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey-icon.png "Greasemonkey")
 
 Greasemonkey is a userscript manager for Firefox, written by Anthony Lieuallen, Aaron Boodman and Johan Sundström. It was the first extension to allow userscripts to be run in a web browser.
 
@@ -19,7 +19,11 @@ Firefox will prompt you to restart to complete the installation. You can either 
 
 ## Installing Userscripts
 
-Once Greasemonkey is installed, installing userscripts from [OpenUserJS.org](https://openuserjs.org/) is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page. A confirmation dialog box should pop up, showing you details about the script and the websites it can access. Click "Install" if you want to go ahead, and you should get a confirmation that the script has been installed.
+Once Greasemonkey is installed, installing userscripts from [OpenUserJS.org](https://openuserjs.org/) is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page.
+
+![Screenshot of an OpenUserJS script page](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script")
+
+A confirmation dialog box should pop up, showing you details about the script and the websites it can access. Click "Install" if you want to go ahead, and you should get a confirmation that the script has been installed.
 
 ![Screenshot of Greasemonkey script installation warning](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey4.png "Greasemonkey script installation warning")
 
