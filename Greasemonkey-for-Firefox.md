@@ -1,4 +1,5 @@
 # Greasemonkey for Firefox
+![Greasemonkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey_icon.png "Greasemonkey")
 
 Greasemonkey is a userscript manager for Firefox, written by Anthony Lieuallen, Aaron Boodman and Johan Sundström. It was the first extension to allow userscripts to be run in a web browser.
 
@@ -6,11 +7,21 @@ Greasemonkey is a userscript manager for Firefox, written by Anthony Lieuallen, 
 
 To get userscripts going in Greasemonkey, first you have to install it from the [Mozilla Add-Ons](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) website, addons.mozilla.org (AMO). This will show you the latest Greasemonkey version that will work with your version of Firefox.
 
-From the Greasemonkey page on AMO, click the green "+ Add to Firefox" button to install the extension. Firefox will show a warning and ask you to confirm the extension. Click "Install now". Firefox will prompt you to restart to complete the installation. You can either restart straight away, or finish what you were doing, close all Firefox windows, then start the browser up again. When Firefox restarts, you may see it do a compatibility check on your add-ons. Once it has finished, you should see Greasemonkey's monkey icon at the top of the window, near the search box.
+![Screenshot of Greasemonkey page at addons.mozilla.org](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey1.png "Greasemonkey in Mozilla Add-Ons")
+
+From the Greasemonkey page on AMO, click the green "+ Add to Firefox" button to install the extension. Firefox will show a warning and ask you to confirm the extension. Click "Install now".
+
+![Screenshot of Firefox extension installation warning](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey2.png "Firefox add-on installation warning")
+
+Firefox will prompt you to restart to complete the installation. You can either restart straight away, or finish what you were doing, close all Firefox windows, then start the browser up again. When Firefox restarts, you may see it do a compatibility check on your add-ons. Once it has finished, you should see Greasemonkey's monkey icon at the top of the window, near the search box.
+
+![Screenshot of Greasemonkey installed](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey3.png "Greasemonkey installed")
 
 ## Installing Userscripts
 
 Once Greasemonkey is installed, installing userscripts from [OpenUserJS.org](https://openuserjs.org/) is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page. A confirmation dialog box should pop up, showing you details about the script and the websites it can access. Click "Install" if you want to go ahead, and you should get a confirmation that the script has been installed.
+
+![Screenshot of Greasemonkey script installation warning](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey4.png "Greasemonkey script installation warning")
 
 Sometimes, Greasemonkey shows you the source code of the userscript, rather than popping up the installation dialog straight away. At the top, there should be a prompt asking you whether to install it. Click "Install script", and you should get the installation dialog as normal.
 
@@ -21,6 +32,8 @@ NB After installing a userscript, you won't normally notice any further changes 
 ## Managing Userscripts
 
 If you click the arrow to the right of Greasemonkey's monkey icon, there is an option to "Manage user scripts..." This will take you to a User Scripts page in Firefox's Add-ons Manager, which you can also find at [about:addons](about:addons). Buttons here let you enable, disable or remove each installed script. Clicking the gear icon above the list will let you check for updates (by default, Greasemonkey also does weekly automatic checks).
+
+![Screenshot of Firefox Add-ons Manager User Scripts page](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey5.png "Userscript management in Firefox")
 
 ## Trouble shooting
 
