@@ -41,7 +41,7 @@ Clicking on the Tampermonkey icon at any time will take you to a menu that shows
 
 ![Screenshot of Tampermonkey Options screen](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an5.png "Tampermonkey Options")
 
-In the Options screen, the "Installed scripts" tab is the main place to manage your userscripts. The numbered circle to the left of each script shows you the order they run in, and whether they are enabled (green) or disabled (red) - click it to toggle the status. You can also uninstall userscipts (trash can icon), or check for new updates (click the "last updated" date).
+In the Options screen, the "Installed scripts" tab is the main place to manage your userscripts. The numbered circle to the left of each script shows you the order they run in, and whether they are enabled (green) or disabled (red) - click it to toggle the status. You can also uninstall userscripts (trash can icon), or check for new updates (click the "last updated" date).
 
 ## Trouble shooting
 
@@ -53,5 +53,5 @@ Sometimes, when you use more than one userscript on the same web page, they need
 
 * [Get Tampermonkey from the Google Play Store](https://play.google.com/store/apps/details?id=net.biniok.tampermonkey)
 * [[Tampermonkey for Opera]]
-* [[Tampermonkey for Android]]
+* [[Tampermonkey for Chrome]]
 * [Tampermonkey.net](http://tampermonkey.net/) - documentation, discussion and downloads for other versions of Tampermonkey.
