@@ -28,3 +28,4 @@ Web browser                    | Installation Method
 [[Firefox]]                    | [[ Greasemonkey | Greasemonkey for Firefox]]
 [[Opera]]                      | [[ Violentmonkey | Violentmonkey for Opera ]]
 [[Opera]] (v15 and above only) | [[ Tampermonkey | Tampermonkey for Opera]]
+[[Tampermonkey for Android]]   |
