@@ -12,7 +12,6 @@
 [oujsScriptPageScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script"
 [greasemonkeyInstallationScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey4.png "Greasemonkey script installation warning"
 
-
 ## Greasemonkey for Firefox
 ![Greasemonkey icon][greasemonkeyIcon]
 
