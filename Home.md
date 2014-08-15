@@ -33,5 +33,5 @@ The above could be subject to change... figuring out how to manage this on multi
 
 * Images should always go in the images subfolder and never attached.
 * All .md files should be in the first tier and never in a subfolder.
-* Image reference should be camel-cased
+* Link and Image references should be camel-cased
 
