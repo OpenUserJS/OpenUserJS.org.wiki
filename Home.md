@@ -9,7 +9,7 @@ Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUse
 
 * Please **do** use absolute urls for GitHub references other than OpenUserJS.org and don't use wiki urls or relative urls e.g.
 
-`[somePageOnOUJSwiki]: ../wiki/someDocument
+`[somePageOnOUJSwiki]: ../wiki/someDocument`
 <br />
 `[somePageOnOtherWikis]: https://github.com/someOrganization/someProject/wiki/someDocument
 <br />
