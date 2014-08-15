@@ -1,8 +1,11 @@
+[githubFavicon]: https://assets-cdn.github.com/favicon.ico
+[oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
+
 ## Violent Monkey for Opera
 
 ![Violent Monkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey_icon.png "Violent Monkey")
 
-Violent Monkey is a userscript manager for the [Opera](../Opera) web browser, written by @gera2ld.
+Violent Monkey is a userscript manager for the [Opera ![on GitHub][githubFavicon]](Opera) web browser, written by @gera2ld.
 
 ### Installing Violent Monkey
 
