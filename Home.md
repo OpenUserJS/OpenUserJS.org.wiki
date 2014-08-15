@@ -2,7 +2,7 @@
 
 Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png) OpenUserJS.org wiki!
 
-### Guidelines
+### Guidelines for contributing
 
 * Please do use absolute urls for GitHub references and don't use wiki urls or relative urls e.g.
 
