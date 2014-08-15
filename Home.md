@@ -34,3 +34,5 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 * Always use Link and image references
 * Link and Image references should be camel-cased
 * OUJS site wiki .md Links should not include the `.md`
+* All wiki pages must be in markdown format. Avoid using HTML markup.
+
