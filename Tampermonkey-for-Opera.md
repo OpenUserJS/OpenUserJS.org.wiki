@@ -1,11 +1,12 @@
-# Tampermonkey for Opera
+## Tampermonkey for Opera
+
 ![Tampermonkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey")
 
-Tampermonkey is a userscript manager for Opera and other similar web browsers, written by Jan Biniok. There are also versions for [[Chrome | Tampermonkey for Chrome]] and [[Android | Tampermonkey for Android]].
+Tampermonkey is a userscript manager for Opera and other similar web browsers, written by Jan Biniok. There are also versions for [Chrome](../Tampermonkey-for-Chrome) and [Android](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Tampermonkey-for-Android).
 
-## Installing Tampermonkey
+### Installing Tampermonkey
 
-To get userscripts going with the Opera version of Tampermonkey, first you have to install it from the [Opera Add-ons website](https://addons.opera.com/en/extensions/details/tampermonkey-beta/). It works with recent versions of Opera (v15 or newer, which are based on the Blink rendering engine). If you have to use an older version of Opera, you probably need to use [[Violent Monkey | Violentmonkey for Opera]] instead of Tampermonkey.
+To get userscripts going with the Opera version of Tampermonkey, first you have to install it from the [Opera Add-ons website](https://addons.opera.com/extensions/details/tampermonkey-beta/). It works with recent versions of Opera *(v15 or newer, which are based on the Blink rendering engine)*. If you have to use an older version of Opera, you probably need to use [Violent Monkey](../Violentmonkey-for-Opera) instead of Tampermonkey.
 
 ![Screenshot of Tampermonkey page in Opera Add-ons](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_op1.png "Tampermonkey in the Opera Add-ons website")
 
@@ -13,7 +14,7 @@ From the Tampermonkey page in Opera Add-ons, click the green "+ Add to Opera" bu
 
 ![Screenshot of Tampermonkey installation](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_op2.png "Tampermonkey installed")
 
-## Installing Userscripts
+### Installing Userscripts
 
 Once Tampermonkey is installed, installing userscripts from [OpenUserJS.org](https://openuserjs.org/) is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page.
 
@@ -27,7 +28,7 @@ Installing userscripts from other sources is a similar process. You just need to
 
 NB After installing a userscript, you won't normally notice any further changes until you visit a website that it runs on.
 
-## Managing Userscripts
+### Managing Userscripts
 
 Clicking on the Tampermonkey icon at any time will pop up a menu that shows you what userscripts are running on the website you are looking at. It also lets you check for updated scripts (it does daily automatic checks by default), and open the Tampermonkey Dashboard.
 
@@ -35,15 +36,15 @@ Clicking on the Tampermonkey icon at any time will pop up a menu that shows you 
 
 In the Dashboard, the "Installed scripts" tab is the main place to manage your userscripts. The numbered circle to the left of each script shows you the order they run in, and whether they are enabled (green) or disabled (red) - click it to toggle the status. You can also uninstall userscripts (trash can icon), or check for new updates (click the "last updated" date).
 
-## Trouble shooting
+### Trouble shooting
 
 If you think a userscript is causing problems, the easiest way to check is to switch off Tampermonkey, reload the web page, and see if the symptoms go away. You can do this by clicking on the Tampermonkey icon then clicking "Enabled"; the tick icon should change to a cross. If it looks like a script problem and you have more than one script running on a web page, you can disable them all in Tampermonkey's dashboard then re-enable them one by one, until you find the culprit. Remember to reload the web page each time - userscripts normally only run when a web page loads.
 
 Sometimes, when you use more than one userscript on the same web page, they need to run in a particular order. You can change the order using the Tampermonkey dashboard. In the "Sort order" column, click on the triple-line icon for the script you want to move, move the mouse up or down to change the order, then click again.
 
-## More...
+### More...
 
 * [Get Tampermonkey from the Opera Add-ons website](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)
-* [[Tampermonkey for Chrome]]
-* [[Tampermonkey for Android]]
+* [Tampermonkey for Chrome](../Tampermonkey-for-Chrome)
+* [Tampermonkey for Android](../Tampermonkey-for-Android)
 * [Tampermonkey.net](http://tampermonkey.net/) - documentation, discussion and downloads for other versions of Tampermonkey.

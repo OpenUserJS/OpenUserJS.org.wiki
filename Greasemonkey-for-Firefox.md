@@ -1,11 +1,11 @@
-# Greasemonkey for Firefox
+## Greasemonkey for Firefox
 ![Greasemonkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey-icon.png "Greasemonkey")
 
 Greasemonkey is a userscript manager for Firefox, written by Anthony Lieuallen, Aaron Boodman and Johan Sundström. It was the first extension to allow userscripts to be run in a web browser.
 
-## Installing Greasemonkey
+### Installing Greasemonkey
 
-To get userscripts going in Greasemonkey, first you have to install it from the [Mozilla Add-Ons](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) website, addons.mozilla.org (AMO). This will show you the latest Greasemonkey version that will work with your version of Firefox.
+To get userscripts going in Greasemonkey, first you have to install it from the [Mozilla Add-Ons](https://addons.mozilla.org/firefox/addon/greasemonkey/) website, addons.mozilla.org *(AMO)*. This will show you the latest Greasemonkey version that will work with your version of Firefox.
 
 ![Screenshot of Greasemonkey page at addons.mozilla.org](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey1.png "Greasemonkey in Mozilla Add-Ons")
 
@@ -17,7 +17,7 @@ Firefox will prompt you to restart to complete the installation. You can either 
 
 ![Screenshot of Greasemonkey installed](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey3.png "Greasemonkey installed")
 
-## Installing Userscripts
+### Installing Userscripts
 
 Once Greasemonkey is installed, installing userscripts from [OpenUserJS.org](https://openuserjs.org/) is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page.
 
@@ -33,13 +33,13 @@ Installing userscripts from other sources is a similar process. You just need to
 
 NB After installing a userscript, you won't normally notice any further changes until you visit a website that it runs on.
 
-## Managing Userscripts
+### Managing Userscripts
 
 If you click the arrow to the right of Greasemonkey's monkey icon, there is an option to "Manage user scripts..." This will take you to a User Scripts page in Firefox's Add-ons Manager, which you can also find at [about:addons](about:addons). Buttons here let you enable, disable or remove each installed script. Clicking the gear icon above the list will let you check for updates (by default, Greasemonkey also does weekly automatic checks).
 
 ![Screenshot of Firefox Add-ons Manager User Scripts page](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey5.png "Userscript management in Firefox")
 
-## Trouble shooting
+### Trouble shooting
 
 If you think a userscript is causing problems, the easiest way to check is to switch off Greasemonkey, reload the web page, and see if the symptoms go away. You can turn it on or off by clicking the monkey icon, which should turn grey when disabled. A common problem is doing this by accident!
 
@@ -47,7 +47,7 @@ If it looks like you have a script problem and you have more than one script run
 
 Sometimes, when you use more than one userscript on the same web page, they need to run in a particular order. You can also use the Add-ons Manager to achieve this. Click "execution order" above the list of scripts to see what order they will run in, then right-click on the individual scripts to make them execute first, last, sooner or later.
 
-## More...
+### More...
 
-* [Get Firefox from Add-ons.Mozilla.org](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)
+* [Get Firefox from Add-ons.Mozilla.org](https://addons.mozilla.org/firefox/addon/greasemonkey/)
 * [Greasespot.net](http://www.greasespot.net/) - blog, documentation and discussion about Greasemonkey.
