@@ -4,7 +4,7 @@ Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUse
 
 ### Guidelines
 
-Please do use document only urls and don't use wiki urls e.g.
+Please do use document only urls for GitHub references and don't use wiki urls e.g.
 
 ``` md
 [![][oujsFavicon]](/about/someDocument) [some name ![on GitHub][githubFavicon]](someDocument)
