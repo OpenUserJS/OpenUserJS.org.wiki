@@ -27,7 +27,7 @@ Find your web browser in the table below, and follow the links to find out the o
 
 Web browser | Installation Method
 --- |---
-[[Chrome ![on GitHub][githubFavicon]| Chrome]] | [Tampermonkey](../Tampermonkey-for-Chrome)
+[Chrome ![on GitHub][githubFavicon]](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Chrome) | [Tampermonkey](../Tampermonkey-for-Chrome)
 [Firefox](../Firefox) | [Greasemonkey](../Greasemonkey-for-Firefox)
 [Opera](../Opera) | [Violentmonkey](../Violentmonkey-for-Opera)
 [Opera](../Opera) *(v15 and above only)* | [Tampermonkey](../Tampermonkey-for-Opera)
