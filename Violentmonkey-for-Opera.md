@@ -48,5 +48,5 @@ Sometimes, when you use more than one userscript on the same web page, they need
 ### More...
 
 * [Get Violent Monkey from the Opera Add-ons website](https://addons.opera.com/extensions/details/violent-monkey/)
-* [Violentmonkey wiki](https://github.com/gera2ld/Violentmonkey/wiki) - (limited) documentation for Violent Monkey in recent versions of Opera *(v15+, based on the Blink rendering engine)*.
+* [Violentmonkey wiki](https://github.com/gera2ld/Violentmonkey/wiki) - documentation for Violent Monkey in recent versions of Opera *(v15+, based on the Blink rendering engine)*.
 * [Violentmonkey-oex wiki](https://github.com/gera2ld/Violentmonkey-oex/wiki) - documentation for Violent Monkey in Opera v11.64 or v12 *(based on the Presto rendering engine)*.

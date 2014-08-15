@@ -5,7 +5,7 @@
 
 ![Tampermonkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey")
 
-Tampermonkey is a userscript manager extension for [[Chrome]], [[Opera]] and other similar web browsers, written by Jan Biniok. However, it is also available as a standalone, userscript enabled web browser for Android mobile devices. The version currently available is a Beta release and is rather basic as a web browser, so it may not have all the features required to make some websites work, but it is reasonably comprehensive in its support for userscripts.
+Tampermonkey is a userscript manager extension for [Chrome ![on GitHub][githubFavicon]](Chrome), [Opera ![on GitHub][githubFavicon]](Opera) and other similar web browsers, written by Jan Biniok. However, it is also available as a standalone, userscript enabled web browser for Android mobile devices. The version currently available is a Beta release and is rather basic as a web browser, so it may not have all the features required to make some websites work, but it is reasonably comprehensive in its support for userscripts.
 
 #### Installing Tampermonkey
 
