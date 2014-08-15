@@ -31,8 +31,8 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 
 * Images should always go in the images subfolder and **never** attached.
 * All .md files should be in the first tier and **never** in a subfolder.
-* Always use Link and image references
-* Link and Image references should be camel-cased
+* Always use Link and image references and always at the top of the file.
+* Link and Image references should be camel-cased and always at the top of the file.
 * OUJS site wiki .md Links should not include the `.md`
 * All wiki pages must be in markdown format. Avoid using HTML markup.
-
+* Pages should have a final newline at the end of the file
