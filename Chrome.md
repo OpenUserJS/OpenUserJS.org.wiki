@@ -1,3 +1,4 @@
+[wikiTampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
 [githubFavicon]: https://assets-cdn.github.com/favicon.ico
 [oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
 
@@ -10,4 +11,4 @@ To run userscripts on Chrome, you normally need a manager extension such as Tamp
 * [Get Chrome](https://www.google.com/chrome/browser/)
 * [Chrome on Wikipedia](http://www.wikipedia.org/wiki/Google_Chrome)
 * [Chrome support](https://support.google.com/chrome/)
-* [Tampermonkey for Chrome ![on GitHub][githubFavicon]](Tampermonkey-for-Chrome)
+* [Tampermonkey for Chrome ![on GitHub][githubFavicon]][wikiTampermonkeyForChrome]
