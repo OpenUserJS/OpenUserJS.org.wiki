@@ -1,6 +1,9 @@
-[wikiTampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
 [githubFavicon]: https://assets-cdn.github.com/favicon.ico
-[oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
+[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
+[chromeBrowser]: https://www.google.com/chrome/browser/
+[wikipediaChrome]: http://www.wikipedia.org/wiki/Google_Chrome
+[chromeSupport]: https://support.google.com/chrome/
+[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
 
 ## Chrome
 
@@ -8,7 +11,7 @@ Chrome is a free web browser developed by Google. Most of its code has been rele
 
 To run userscripts on Chrome, you normally need a manager extension such as Tampermonkey.
 
-* [Get Chrome](https://www.google.com/chrome/browser/)
-* [Chrome on Wikipedia](http://www.wikipedia.org/wiki/Google_Chrome)
-* [Chrome support](https://support.google.com/chrome/)
-* [Tampermonkey for Chrome ![on GitHub][githubFavicon]][wikiTampermonkeyForChrome]
+* [Get Chrome][chromeBrowser]
+* [Chrome on Wikipedia][wikipediaChrome]
+* [Chrome support][chromeSupport]
+* [Tampermonkey for Chrome][tampermonkeyForChrome]
