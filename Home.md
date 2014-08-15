@@ -25,8 +25,8 @@ Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUse
 ```
 The above could be subject to change... figuring out how to manage this on multiple sites still since GitHub via Gollum does a ton of rewrites that affects normal operations of markdown.
 
-* Always use h2 through h6 and never use h1
-* First line should always be a h2 with the document title. e.g.
+* Always use h2 through h6 and never use h1.
+* First line should always be a h2 with the document title and should be the only h2. e.g.
 ```
 ## Some Title
 ```
