@@ -1,17 +1,3 @@
-[githubFavicon]: https://assets-cdn.github.com/favicon.ico
-[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
-[oujs]: https://openuserjs.org/
-[amoGreasemonkey]: https://addons.mozilla.org/firefox/addon/greasemonkey/
-[aboutAddons]: about:addons
-[aomUserScriptsScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey5.png "Userscript management in Firefox"
-[greasespot]: http://www.greasespot.net/
-[greasemonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey-icon.png "Greasemonkey"
-[greasemonkeyAMOscreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey1.png "Greasemonkey in Mozilla Add-Ons"
-[greasemonkeyFirefoxScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey2.png "Firefox add-on installation warning"
-[greasemonkeyFirefoxScreenshot2]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey3.png "Greasemonkey installed"
-[oujsScriptPageScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script"
-[greasemonkeyInstallationScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey4.png "Greasemonkey script installation warning"
-
 ## Greasemonkey for Firefox
 ![Greasemonkey icon][greasemonkeyIcon]
 
@@ -65,3 +51,17 @@ Sometimes, when you use more than one userscript on the same web page, they need
 
 * [Get Firefox from Add-ons.Mozilla.org][amoGreasemonkey]
 * [Greasespot.net][greasespot] - blog, documentation and discussion about Greasemonkey.
+
+[githubFavicon]: https://assets-cdn.github.com/favicon.ico
+[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
+[oujs]: https://openuserjs.org/
+[amoGreasemonkey]: https://addons.mozilla.org/firefox/addon/greasemonkey/
+[aboutAddons]: about:addons
+[aomUserScriptsScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey5.png "Userscript management in Firefox"
+[greasespot]: http://www.greasespot.net/
+[greasemonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey-icon.png "Greasemonkey"
+[greasemonkeyAMOscreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey1.png "Greasemonkey in Mozilla Add-Ons"
+[greasemonkeyFirefoxScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey2.png "Firefox add-on installation warning"
+[greasemonkeyFirefoxScreenshot2]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey3.png "Greasemonkey installed"
+[oujsScriptPageScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script"
+[greasemonkeyInstallationScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/greasemonkey4.png "Greasemonkey script installation warning"

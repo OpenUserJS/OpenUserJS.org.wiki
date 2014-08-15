@@ -1,21 +1,3 @@
-[githubFavicon]: https://assets-cdn.github.com/favicon.ico
-[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
-[oujs]: https://openuserjs.org/
-[tampermonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey"
-[chrome]: ../wiki/Chrome
-[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
-[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
-[operaAddons]: https://addons.opera.com/extensions/details/tampermonkey-beta/
-[violentMonkeyForOpera]: ../wiki/Violentmonkey-for-Opera
-[operaAddonsScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_op1.png "Tampermonkey in the Opera Add-ons website"
-[tampermonkeyOperaScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_op2.png "Tampermonkey installed"
-[oujsScriptPageScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script"
-[tampermonkeyOperaScreenshot2]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey4.png "Installing a script"
-[tampermonkeyOperaScreenshot3]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey5.png "Tampermonkey Dashboard"
-[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
-[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
-[tampermonkeyNet]: http://tampermonkey.net/
-
 ## Tampermonkey for Opera
 
 ![Tampermonkey icon][tampermonkeyIcon]
@@ -66,3 +48,21 @@ Sometimes, when you use more than one userscript on the same web page, they need
 * [Tampermonkey for Chrome][tampermonkeyForChrome]
 * [Tampermonkey for Android][tampermonkeyForAndroid]
 * [Tampermonkey.net][tampermonkeyNet] - documentation, discussion and downloads for other versions of Tampermonkey.
+
+[githubFavicon]: https://assets-cdn.github.com/favicon.ico
+[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
+[oujs]: https://openuserjs.org/
+[tampermonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey"
+[chrome]: ../wiki/Chrome
+[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
+[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
+[operaAddons]: https://addons.opera.com/extensions/details/tampermonkey-beta/
+[violentMonkeyForOpera]: ../wiki/Violentmonkey-for-Opera
+[operaAddonsScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_op1.png "Tampermonkey in the Opera Add-ons website"
+[tampermonkeyOperaScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_op2.png "Tampermonkey installed"
+[oujsScriptPageScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script"
+[tampermonkeyOperaScreenshot2]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey4.png "Installing a script"
+[tampermonkeyOperaScreenshot3]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey5.png "Tampermonkey Dashboard"
+[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
+[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
+[tampermonkeyNet]: http://tampermonkey.net/

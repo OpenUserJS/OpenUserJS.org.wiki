@@ -1,18 +1,3 @@
-[githubFavicon]: https://assets-cdn.github.com/favicon.ico
-[oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
-[oujs]: https://openuserjs.org/
-[violentMonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey_icon.png "Violent Monkey"
-[opera]: ../wiki/Opera
-[gera2ld]: https://github.com/gera2ld
-[operaAddons]: https://addons.opera.com/extensions/details/violent-monkey/
-[violentMonkeyOexWiki]: https://github.com/gera2ld/Violentmonkey-oex/wiki
-[operaAddonsScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey1.png "Violent Monkey in the Opera Add-ons website"
-[violentMonkeyOperaScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey2.png "Violent Monkey installed"
-[oujsScriptPageScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script"
-[violentMonkeyOperaScreenshot2]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey3.png "Installing a script"
-[violentMonkeyOperaScreenshot3]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey4.png "Violent Monkey Dashboard"
-[violentMonkeyWiki]: https://github.com/gera2ld/Violentmonkey/wiki
-
 ## Violent Monkey for Opera
 
 ![Violent Monkey icon][violentMonkeyIcon]
@@ -62,3 +47,18 @@ Sometimes, when you use more than one userscript on the same web page, they need
 * [Get Violent Monkey from the Opera Add-ons website][operaAddons]
 * [Violentmonkey wiki][violentMonkeyWiki] - documentation for Violent Monkey in recent versions of Opera *(v15+, based on the Blink rendering engine)*.
 * [Violentmonkey-oex wiki][violentMonkeyOexWiki] - documentation for Violent Monkey in Opera v11.64 or v12 *(based on the Presto rendering engine)*.
+
+[githubFavicon]: https://assets-cdn.github.com/favicon.ico
+[oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
+[oujs]: https://openuserjs.org/
+[violentMonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey_icon.png "Violent Monkey"
+[opera]: ../wiki/Opera
+[gera2ld]: https://github.com/gera2ld
+[operaAddons]: https://addons.opera.com/extensions/details/violent-monkey/
+[violentMonkeyOexWiki]: https://github.com/gera2ld/Violentmonkey-oex/wiki
+[operaAddonsScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey1.png "Violent Monkey in the Opera Add-ons website"
+[violentMonkeyOperaScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey2.png "Violent Monkey installed"
+[oujsScriptPageScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script"
+[violentMonkeyOperaScreenshot2]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey3.png "Installing a script"
+[violentMonkeyOperaScreenshot3]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey4.png "Violent Monkey Dashboard"
+[violentMonkeyWiki]: https://github.com/gera2ld/Violentmonkey/wiki

@@ -1,14 +1,3 @@
-[githubFavicon]: https://assets-cdn.github.com/favicon.ico
-[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
-[greasemonkeyForFirefox]: ../wiki/Greasemonkey-for-Firefox
-[tampermonkeyForOpera]: ../wiki/Tampermonkey-for-Opera
-[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
-[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
-[violentMonekyForOpera]: ../wiki/Violentmonkey-for-Opera
-[chrome]: ../wiki/Chrome
-[firefox]: ../wiki/Firefox
-[opera]: ../wiki/Opera
-
 ## Userscript HOWTO
 
 These pages are a work in progress, but are intended to help users with no previous knowledge understand how to install and use userscripts on their computer.
@@ -40,3 +29,14 @@ Web browser | Installation Method
 [Opera][opera] | [Violentmonkey][violentMonekyForOpera]
 [Opera][opera] *(v15 and above only)* | [Tampermonkey][tampermonkeyForOpera]
 [Tampermonkey for Android][tampermonkeyForAndroid] |
+
+[githubFavicon]: https://assets-cdn.github.com/favicon.ico
+[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
+[greasemonkeyForFirefox]: ../wiki/Greasemonkey-for-Firefox
+[tampermonkeyForOpera]: ../wiki/Tampermonkey-for-Opera
+[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
+[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
+[violentMonekyForOpera]: ../wiki/Violentmonkey-for-Opera
+[chrome]: ../wiki/Chrome
+[firefox]: ../wiki/Firefox
+[opera]: ../wiki/Opera

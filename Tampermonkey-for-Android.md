@@ -1,20 +1,3 @@
-[githubFavicon]: https://assets-cdn.github.com/favicon.ico
-[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
-[tampermonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey"
-[chrome]: ../wiki/Chrome
-[opera]: ../wiki/Opera
-[gooPlayStoreTampermonkey]: https://play.google.com/store/apps/details?id=net.biniok.tampermonkey
-[tampermonkeyGooPlayScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an1.png "Tampermonkey in the Google Play Store"
-[tampermonkeyAndroidScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an2.png "Accept permisisons"
-[oujs]: https://openuserjs.org/
-[oujsScriptPageScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script_an.png "Ready to install a script"
-[tampermonkeyAndroidScreenshot2]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an3.png "Install via Tampermonkey"
-[tampermonkeyAndroidScreenshot3]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an4.png "Installing a script"
-[tampermonkeyAndroidScreenshot4]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an5.png "Tampermonkey Options"
-[tampermonkeyNet]: http://tampermonkey.net/
-[tampermonkeyForOpera]: ../wiki/Tampermonkey-for-Opera
-[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
-
 ## Tampermonkey for Android
 
 ![Tampermonkey icon][tampermonkeyIcon]
@@ -73,3 +56,20 @@ Sometimes, when you use more than one userscript on the same web page, they need
 * [Tampermonkey for Opera][tampermonkeyForOpera]
 * [Tampermonkey for Chrome][tampermonkeyForChrome]
 * [Tampermonkey.net][tampermonkeyNet] - documentation, discussion and downloads for other versions of Tampermonkey.
+
+[githubFavicon]: https://assets-cdn.github.com/favicon.ico
+[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
+[tampermonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey"
+[chrome]: ../wiki/Chrome
+[opera]: ../wiki/Opera
+[gooPlayStoreTampermonkey]: https://play.google.com/store/apps/details?id=net.biniok.tampermonkey
+[tampermonkeyGooPlayScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an1.png "Tampermonkey in the Google Play Store"
+[tampermonkeyAndroidScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an2.png "Accept permisisons"
+[oujs]: https://openuserjs.org/
+[oujsScriptPageScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script_an.png "Ready to install a script"
+[tampermonkeyAndroidScreenshot2]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an3.png "Install via Tampermonkey"
+[tampermonkeyAndroidScreenshot3]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an4.png "Installing a script"
+[tampermonkeyAndroidScreenshot4]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_an5.png "Tampermonkey Options"
+[tampermonkeyNet]: http://tampermonkey.net/
+[tampermonkeyForOpera]: ../wiki/Tampermonkey-for-Opera
+[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome

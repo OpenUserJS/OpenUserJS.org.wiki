@@ -1,6 +1,3 @@
-[githubFavicon]: https://assets-cdn.github.com/favicon.ico
-[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
-
 ## Welcome
 
 Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
@@ -38,3 +35,6 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 * OUJS site wiki .md Links should not include the `.md`
 * All wiki pages must be in markdown format. Avoid using HTML markup.
 * Pages should have a final newline at the end of the file
+
+[githubFavicon]: https://assets-cdn.github.com/favicon.ico
+[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
