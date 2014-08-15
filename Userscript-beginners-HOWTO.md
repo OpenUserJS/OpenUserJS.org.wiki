@@ -1,10 +1,10 @@
 [githubFavicon]: https://assets-cdn.github.com/favicon.ico
 [oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
-[greasemonkeyForFirefox]: ../Greasemonkey-for-Firefox
-[tampermonkeyForOpera]: ../Tampermonkey-for-Opera
-[tampermonkeyForChrome]: ../Tampermonkey-for-Chrome
-[tampermonkeyForAndroid]: ../Tampermonkey-for-Android
-[violentMonekyForOpera]: ../Violentmonkey-for-Opera
+[greasemonkeyForFirefox]: ../wiki/Greasemonkey-for-Firefox
+[tampermonkeyForOpera]: ../wiki/Tampermonkey-for-Opera
+[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
+[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
+[violentMonekyForOpera]: ../wiki/Violentmonkey-for-Opera
 [chrome]: ../wiki/Chrome
 [firefox]: ../wiki/Firefox
 [opera]: ../wiki/Opera
