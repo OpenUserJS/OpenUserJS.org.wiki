@@ -1,5 +1,13 @@
 [githubFavicon]: https://assets-cdn.github.com/favicon.ico
-[oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
+[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
+[greasemonkeyForFirefox]: ../wiki/Greasemonkey-for-Firefox
+[tampermonkeyForOpera]: ../wiki/Tampermonkey-for-Opera
+[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
+[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
+[violentMonekyForOpera]: ../wiki/Violentmonkey-for-Opera
+[chrome]: ../wiki/Chrome
+[firefox]: ../wiki/Firefox
+[opera]: ../wiki/Opera
 
 ## Userscript HOWTO
 
@@ -27,8 +35,8 @@ Find your web browser in the table below, and follow the links to find out the o
 
 Web browser | Installation Method
 --- |---
-[Chrome ![on GitHub][githubFavicon]](Chrome) | [Tampermonkey ![on GitHub][githubFavicon]](Tampermonkey-for-Chrome)
-[Firefox ![on GitHub][githubFavicon]](Firefox) | [Greasemonkey ![on GitHub][githubFavicon]](Greasemonkey-for-Firefox)
-[Opera ![on GitHub][githubFavicon]](Opera) | [Violentmonkey ![on GitHub][githubFavicon]](Violentmonkey-for-Opera)
-[Opera ![on GitHub][githubFavicon]](Opera) *(v15 and above only)* | [Tampermonkey ![on GitHub][githubFavicon]](Tampermonkey-for-Opera)
-[Tampermonkey for Android ![on GitHub][githubFavicon]](Tampermonkey-for-Android) |
+[Chrome][chrome] | [Tampermonkey][tampermonkeyForChrome]
+[Firefox][firefox] | [Greasemonkey][greasemonkeyForFirefox]
+[Opera][opera] | [Violentmonkey][violentMonekyForOpera]
+[Opera][opera] *(v15 and above only)* | [Tampermonkey][tampermonkeyForOpera]
+[Tampermonkey for Android][tampermonkeyForAndroid] |
