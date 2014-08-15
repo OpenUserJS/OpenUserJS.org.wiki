@@ -1,35 +1,50 @@
 [githubFavicon]: https://assets-cdn.github.com/favicon.ico
-[oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
+[oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
+[oujs]: https://openuserjs.org/
+[tampermonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey"
+[chrome]: ../wiki/Chrome
+[opera]: ../wiki/Opera
+[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
+[gooChromeWebStoreTampermonkey]: https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
+[tampermonkeyNet]: http://tampermonkey.net/
+[tampermonkeyGooChromeWebStoreScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey1.png "Tampermonkey in the Chrome Web Store"
+[tampermonkeyChromeScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey2.png "Confirm extension"
+[tampermonkeyChromeScreenshot2]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey3.png "Tampermonkey installed"
+[oujsScriptPageScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script"
+[tampermonkeyChromeScreenshot3]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey4.png "Installing a script"
+[tampermonkeyChromeScreenshot4]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey5.png "Tampermonkey Dashboard"
+[tampermonkeyForOpera]: ../wiki/Tampermonkey-for-Opera
+[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
 
 ## Tampermonkey for Chrome
 
-![Tampermonkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey")
+![Tampermonkey icon][tampermonkeyIcon]
 
-Tampermonkey is a userscript manager for [Chrome ![on GitHub][githubFavicon]](Chrome) and other similar web browsers, written by Jan Biniok. There are also versions for [Opera ![on GitHub][githubFavicon]](Tampermonkey-for-Opera) and [Android ![on GitHub][githubFavicon]](Tampermonkey-for-Android).
+Tampermonkey is a userscript manager for [Chrome][chrome] and other similar web browsers, written by Jan Biniok. There are also versions for [Opera][opera] and [Android][tampermonkeyForAndroid].
 
 ### Installing Tampermonkey
 
-To get userscripts going with the desktop version of Tampermonkey, first you have to install it from the [Chrome Web Store](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). The version in the store works with recent versions of Chrome (v22 or newer, which are based on the Blink rendering engine). If you have to use an older version of Chrome, you may be able to get a compatible extension from [Tampermonkey.net](http://tampermonkey.net/).
+To get userscripts going with the desktop version of Tampermonkey, first you have to install it from the [Chrome Web Store][gooChromeWebStoreTampermonkey]. The version in the store works with recent versions of Chrome (v22 or newer, which are based on the Blink rendering engine). If you have to use an older version of Chrome, you may be able to get a compatible extension from [Tampermonkey.net][tampermonkeyNet].
 
-![Screenshot of Tampermonkey page in Chrome Web Store](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey1.png "Tampermonkey in the Chrome Web Store")
+![Screenshot of Tampermonkey page in Chrome Web Store][tampermonkeyGooChromeWebStoreScreenshot]
 
 From the Tampermonkey page in the Chrome Store, click the blue "+ FREE" button to install the extension. Chrome will ask you to confirm the extension. Click "Add".
 
-![Screenshot of Chrome's confirm extension dialog](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey2.png "Confirm extension")
+![Screenshot of Chrome's confirm extension dialog][tampermonkeyChromeScreenshot1]
 
 Once Tampermonkey has finished installing, you should see a confirmation page from the Tampermonkey website and a pop-up confirming that Tampermonkey has been added to Chrome. This should point to a new Tampermonkey icon at the top of the Chrome window, next to the Omnibox.
 
-![Screenshot of Tampermonkey installation](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey3.png "Tampermonkey installed")
+![Screenshot of Tampermonkey installation][tampermonkeyChromeScreenshot2]
 
 ### Installing Userscripts
 
-Once Tampermonkey is installed, installing userscripts from [OpenUserJS.org](https://openuserjs.org/) is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page.
+Once Tampermonkey is installed, installing userscripts from [OpenUserJS.org][oujs] is simple. Navigate to the OpenUserJS page for the script, then click the blue "Install" button at the top of the page.
 
-![Screenshot of an OpenUserJS script page](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script")
+![Screenshot of an OpenUserJS script page][oujsScriptPageScreenshot1]
 
 Tampermonkey will display a screen showing you where the userscript has come from, what websites it can access, its source code, and a warning to only install scripts from sources that you trust. If you do want to install the script, click the "Install" button, otherwise click "Cancel".
 
-![Screenshot of Tampermonkey script installation](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey4.png "Installing a script")
+![Screenshot of Tampermonkey script installation][tampermonkeyChromeScreenshot3]
 
 Installing userscripts from other sources is a similar process. You just need to find the installation link for the script. This will be a button or link to a file with a name that ends ".user.js"
 
@@ -39,7 +54,7 @@ NB After installing a userscript, you won't normally notice any further changes 
 
 Clicking on the Tampermonkey icon at any time will pop up a menu that shows you what userscripts are running on the website you are looking at. It also lets you check for updated scripts (it does daily automatic checks by default), and open the Tampermonkey Dashboard.
 
-![Screenshot of Tampermonkey Dashboard](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey5.png "Tampermonkey Dashboard")
+![Screenshot of Tampermonkey Dashboard][tampermonkeyChromeScreenshot4]
 
 In the Dashboard, the "Installed scripts" tab is the main place to manage your userscripts. The numbered circle to the left of each script shows you the order they run in, and whether they are enabled (green) or disabled (red) - click it to toggle the status. You can also uninstall userscripts (trash can icon), or check for new updates (click the "last updated" date).
 
@@ -51,7 +66,7 @@ Sometimes, when you use more than one userscript on the same web page, they need
 
 ### More...
 
-* [Get Tampermonkey from the Chrome Web Store](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
-* [Tampermonkey for Opera ![on GitHub][githubFavicon]](Tampermonkey-for-Opera)
-* [Tampermonkey for Android ![on GitHub][githubFavicon]](Tampermonkey-for-Android)
-* [Tampermonkey.net](http://tampermonkey.net/) - documentation, discussion and downloads for other versions of Tampermonkey.
+* [Get Tampermonkey from the Chrome Web Store][gooChromeWebStoreTampermonkey]
+* [Tampermonkey for Opera][tampermonkeyForOpera]
+* [Tampermonkey for Android][tampermonkeyForAndroid]
+* [Tampermonkey.net][tampermonkeyNet] - documentation, discussion and downloads for other versions of Tampermonkey.
