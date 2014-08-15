@@ -1,3 +1,6 @@
+[githubFavicon]: https://assets-cdn.github.com/favicon.ico
+[oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
+
 ## Userscript HOWTO
 
 These pages are a work in progress, but are intended to help users with no previous knowledge understand how to install and use userscripts on their computer.
@@ -22,9 +25,9 @@ To reduce security risks, most userscript managers let you control which website
 
 Find your web browser in the table below, and follow the links to find out the options for making userscripts work on your computer.
 
-Web browser                    | Installation Method
--------------------------------|--------------------------------------------
-[Chrome](../Chrome) | [Tampermonkey](../Tampermonkey-for-Chrome)
+Web browser | Installation Method
+--- |---
+[[Chrome ![on GitHub][githubFavicon]| Chrome]] | [Tampermonkey](../Tampermonkey-for-Chrome)
 [Firefox](../Firefox) | [Greasemonkey](../Greasemonkey-for-Firefox)
 [Opera](../Opera) | [Violentmonkey](../Violentmonkey-for-Opera)
 [Opera](../Opera) *(v15 and above only)* | [Tampermonkey](../Tampermonkey-for-Opera)
