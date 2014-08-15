@@ -11,7 +11,7 @@ Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUse
 
 `[somePageOnOUJSwiki]: ../wiki/someDocument`
 <br />
-`[somePageOnOtherWikis]: https://github.com/someOrganization/someProject/wiki/someDocument
+`[somePageOnOtherWikis]: https://github.com/someOrganization/someProject/wiki/someDocument`
 <br />
 `[some name on other wikis][somePageOnOtherWikis]`
 <br />
