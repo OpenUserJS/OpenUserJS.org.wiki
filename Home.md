@@ -22,11 +22,12 @@ Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUse
 `[[some name | someDocument]]`
 
 * First line should always be a h2 with the document title and should be the only h2. e.g.
-* Always use h2 through h6 and never use h1.
 
 ```
 ## Some Title
 ```
+
+* Always use h2 through h6 and never use h1.
 
 * Images should always go in the images subfolder and **never** attached.
 * All .md files should be in the first tier and never in a subfolder.
