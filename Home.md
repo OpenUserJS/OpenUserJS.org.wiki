@@ -4,7 +4,9 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 
 ### Guidelines for Contributing
 
-* Please **do** use absolute urls for GitHub references other than OpenUserJS.org and don't use wiki urls or relative urls e.g.
+* Please **do** use absolute urls for GitHub references other than OpenUserJS.org and don't use wiki urls e.g.
+
+** OKAY **
 
 `[somePageOnOUJSwiki]: ../wiki/Some-Document`
 <br />
@@ -15,6 +17,8 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 `[some name on OpenUserJS wiki][somePageOnOUJSwiki]`
 
 ... instead of...
+
+** NOT OKAY **
 
 `[[some name | someDocument]]`
 
