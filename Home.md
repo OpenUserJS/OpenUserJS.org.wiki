@@ -31,3 +31,6 @@ The above could be subject to change... figuring out how to manage this on multi
 ## Some Title
 ```
 
+* Images should always go in the images subfolder and never attached.
+* All .md files should be in the first tier and never in a subfolder.
+
