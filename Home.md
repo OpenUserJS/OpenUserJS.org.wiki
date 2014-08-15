@@ -4,7 +4,7 @@ Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUse
 
 ### Guidelines
 
-Please do use absolute urls for GitHub references and don't use wiki urls or relative urls e.g.
+* Please do use absolute urls for GitHub references and don't use wiki urls or relative urls e.g.
 
 ``` md
 [![][oujsFavicon]](/about/someDocument) [some name ![on GitHub][githubFavicon]](https://github.com/OpenUserJs/OpenUserJS.org/wiki/someDocument)
@@ -25,5 +25,6 @@ Please do use absolute urls for GitHub references and don't use wiki urls or rel
 ``` md
 [[some name | someDocument]]
 ```
-
+* Always use h2 through h6 and never use h1
+* First line should always be a h2 with the document title.
 
