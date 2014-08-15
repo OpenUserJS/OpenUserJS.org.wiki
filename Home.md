@@ -3,7 +3,7 @@
 
 ## Welcome
 
-Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png) OpenUserJS.org wiki!
+Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 
 ### Guidelines for Contributing
 
@@ -30,7 +30,7 @@ Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUse
 * Always use h2 through h6 and never use h1.
 
 * Images should always go in the images subfolder and **never** attached.
-* All .md files should be in the first tier and never in a subfolder.
+* All .md files should be in the first tier and **never** in a subfolder.
 * Always use Link and image references
 * Link and Image references should be camel-cased
 * OUJS site wiki .md Links should not include the `.md`
