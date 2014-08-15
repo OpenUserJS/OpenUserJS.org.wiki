@@ -33,4 +33,4 @@ Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUse
 * All .md files should be in the first tier and never in a subfolder.
 * Always use Link and image references
 * Link and Image references should be camel-cased
-* .md Links should not include the `.md`
+* OUJS site wiki .md Links should not include the `.md`
