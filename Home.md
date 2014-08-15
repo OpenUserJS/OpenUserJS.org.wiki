@@ -21,6 +21,8 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 
 `[[some name | someDocument]]`
 
+**NOTE** This is still being finalized but appears to be what needs to be done to have multiple site support in the short term.
+
 * First line should always be a h2 with the document title and should be the only h2. e.g.
 
 ```
