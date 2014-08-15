@@ -6,7 +6,7 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 
 * Please **do** use absolute urls for GitHub references other than OpenUserJS.org and don't use wiki urls e.g.
 
-** OKAY **
+**OKAY**
 
 `[somePageOnOUJSwiki]: ../wiki/Some-Document`
 <br />
@@ -18,11 +18,11 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 
 ... instead of...
 
-** NOT OKAY **
+**NOT OKAY**
 
 `[[some name | someDocument]]`
 
-**NOTE** This is still being finalized but appears to be what needs to be done to have multiple site support in the short term.
+**NOTE**: This is still being finalized but appears to be what needs to be done to have multiple site support in the short term.
 
 * First line should always be a h2 with the document title and should be the only h2. e.g.
 
