@@ -9,9 +9,9 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 
 * Please **do** use absolute urls for GitHub references other than OpenUserJS.org and don't use wiki urls or relative urls e.g.
 
-`[somePageOnOUJSwiki]: ../wiki/someDocument`
+`[somePageOnOUJSwiki]: ../wiki/Some-Document`
 <br />
-`[somePageOnOtherWikis]: https://github.com/someOrganization/someProject/wiki/someDocument`
+`[somePageOnOtherWikis]: https://github.com/someOrganization/someProject/wiki/Some-Document`
 <br />
 `[some name on other wikis][somePageOnOtherWikis]`
 <br />
