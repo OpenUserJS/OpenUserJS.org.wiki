@@ -25,6 +25,8 @@ Welcome to the ![icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUse
 ``` md
 [[some name | someDocument]]
 ```
+The above could be subject to change... figuring out how to manage this on multiple sites still.
+
 * Always use h2 through h6 and never use h1
 * First line should always be a h2 with the document title.
 
