@@ -1,3 +1,6 @@
+[githubFavicon]: https://assets-cdn.github.com/favicon.ico
+[oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
+
 ## Tampermonkey for Android
 
 ![Tampermonkey icon](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey")
@@ -53,6 +56,6 @@ Sometimes, when you use more than one userscript on the same web page, they need
 #### More...
 
 * [Get Tampermonkey from the Google Play Store](https://play.google.com/store/apps/details?id=net.biniok.tampermonkey)
-* [Tampermonkey for Opera](../Tampermonkey-for-Opera)
-* [Tampermonkey for Chrome](../Tampermonkey-for-Chrome)
+* [Tampermonkey for Opera ![on GitHub][githubFavicon]](Tampermonkey-for-Opera)
+* [Tampermonkey for Chrome ![on GitHub][githubFavicon]](Tampermonkey-for-Chrome)
 * [Tampermonkey.net](http://tampermonkey.net/) - documentation, discussion and downloads for other versions of Tampermonkey.

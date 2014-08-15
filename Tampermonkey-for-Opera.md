@@ -6,7 +6,7 @@ Tampermonkey is a userscript manager for Opera and other similar web browsers, w
 
 ### Installing Tampermonkey
 
-To get userscripts going with the Opera version of Tampermonkey, first you have to install it from the [Opera Add-ons website](https://addons.opera.com/extensions/details/tampermonkey-beta/). It works with recent versions of Opera *(v15 or newer, which are based on the Blink rendering engine)*. If you have to use an older version of Opera, you probably need to use [Violent Monkey](../Violentmonkey-for-Opera) instead of Tampermonkey.
+To get userscripts going with the Opera version of Tampermonkey, first you have to install it from the [Opera Add-ons website](https://addons.opera.com/extensions/details/tampermonkey-beta/). It works with recent versions of Opera *(v15 or newer, which are based on the Blink rendering engine)*. If you have to use an older version of Opera, you probably need to use [Violent Monkey ![on GitHub][githubFavicon]](Violentmonkey-for-Opera) instead of Tampermonkey.
 
 ![Screenshot of Tampermonkey page in Opera Add-ons](https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_op1.png "Tampermonkey in the Opera Add-ons website")
 
@@ -45,6 +45,6 @@ Sometimes, when you use more than one userscript on the same web page, they need
 ### More...
 
 * [Get Tampermonkey from the Opera Add-ons website](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)
-* [Tampermonkey for Chrome](../Tampermonkey-for-Chrome)
-* [Tampermonkey for Android](../Tampermonkey-for-Android)
+* [Tampermonkey for Chrome ![on GitHub][githubFavicon]](Tampermonkey-for-Chrome)
+* [Tampermonkey for Android ![on GitHub][githubFavicon]](Tampermonkey-for-Android)
 * [Tampermonkey.net](http://tampermonkey.net/) - documentation, discussion and downloads for other versions of Tampermonkey.
