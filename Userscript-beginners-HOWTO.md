@@ -22,12 +22,12 @@ To reduce security risks, most userscript managers let you control which website
 
 Find your web browser in the table below, and follow the links to find out the options for making userscripts work on your computer.
 
-Web browser | Installation Method
---- | ---
-[Chrome][chrome] | [Tampermonkey][tampermonkeyForChrome]
-[Firefox][firefox] | [Greasemonkey][greasemonkeyForFirefox]
-[Opera][opera] | [Violentmonkey][violentMonekyForOpera]
-[Opera][opera] *(v15 and above only)* | [Tampermonkey][tampermonkeyForOpera]
+Web browser                                        | Installation Method
+-------------------------------------------------- | --------------------------------------------------
+[Chrome][chrome]                                   | [Tampermonkey][tampermonkeyForChrome]
+[Firefox][firefox]                                 | [Greasemonkey][greasemonkeyForFirefox]
+[Opera][opera]                                     | [Violentmonkey][violentMonekyForOpera]
+[Opera][opera] *(v15 and above only)*              | [Tampermonkey][tampermonkeyForOpera]
 [Tampermonkey for Android][tampermonkeyForAndroid] |
 
 [githubFavicon]: https://assets-cdn.github.com/favicon.ico
