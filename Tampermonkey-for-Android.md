@@ -50,7 +50,7 @@ If you think a userscript is causing problems and you have more than one script 
 
 Sometimes, when you use more than one userscript on the same web page, they need to run in a particular order. You can change the order using the Tampermonkey dashboard. In the "Sort" column, click on the green arrow icons to move scripts up or down in the sort order.
 
-#### More...
+#### More
 
 * [Get Tampermonkey from the Google Play Store][gooPlayStoreTampermonkey]
 * [Tampermonkey for Opera][tampermonkeyForOpera]

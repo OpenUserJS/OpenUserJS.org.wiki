@@ -47,7 +47,7 @@ If it looks like you have a script problem and you have more than one script run
 
 Sometimes, when you use more than one userscript on the same web page, they need to run in a particular order. You can also use the Add-ons Manager to achieve this. Click "execution order" above the list of scripts to see what order they will run in, then right-click on the individual scripts to make them execute first, last, sooner or later.
 
-### More...
+### More
 
 * [Get Firefox from Add-ons.Mozilla.org][amoGreasemonkey]
 * [Greasespot.net][greasespot] - blog, documentation and discussion about Greasemonkey.

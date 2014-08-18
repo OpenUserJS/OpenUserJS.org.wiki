@@ -42,7 +42,7 @@ If you think a userscript is causing problems, the easiest way to check is to sw
 
 Sometimes, when you use more than one userscript on the same web page, they need to run in a particular order. You can change the order using the Violent Monkey dashboard.  Click and drag the triple-line icon to the right of each script entry to move it up or down in the list.
 
-### More...
+### More
 
 * [Get Violent Monkey from the Opera Add-ons website][operaAddons]
 * [Violentmonkey wiki][violentMonkeyWiki] - documentation for Violent Monkey in recent versions of Opera *(v15+, based on the Blink rendering engine)*.
