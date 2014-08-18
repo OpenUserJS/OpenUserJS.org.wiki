@@ -4,13 +4,13 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 
 ### Guidelines for Contributing
 
-* Please **do** use absolute urls for GitHub references other than OpenUserJS.org and don't use wiki urls e.g.
+* Please **do** use absolute urls for GitHub references other than OUJS. Use document filename page only references for OUJS with no path. Do **not** use wiki urls e.g.
 
 **OKAY**
 
-`[somePageOnOUJSwiki]: ../wiki/Some-Document`
+`[somePageOnOUJSwiki]: Some-Document`
 <br />
-`[somePageOnOtherWikis]: https://github.com/someOrganization/someProject/wiki/Some-Document`
+`[somePageOnOtherWikis]: https://github.com/someOtherOrganization/someOtherProject/wiki/Some-Other-Document`
 <br />
 `[some name on other wikis][somePageOnOtherWikis]`
 <br />

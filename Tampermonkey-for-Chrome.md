@@ -57,9 +57,9 @@ Sometimes, when you use more than one userscript on the same web page, they need
 [oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
 [oujs]: https://openuserjs.org/
 [tampermonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey"
-[chrome]: ../wiki/Chrome
-[opera]: ../wiki/Opera
-[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
+[chrome]: Chrome
+[opera]: Opera
+[tampermonkeyForAndroid]: Tampermonkey-for-Android
 [gooChromeWebStoreTampermonkey]: https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
 [tampermonkeyNet]: http://tampermonkey.net/
 [tampermonkeyGooChromeWebStoreScreenshot]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey1.png "Tampermonkey in the Chrome Web Store"
@@ -68,5 +68,5 @@ Sometimes, when you use more than one userscript on the same web page, they need
 [oujsScriptPageScreenshot1]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/openuserjs_script.png "Ready to install a script"
 [tampermonkeyChromeScreenshot3]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey4.png "Installing a script"
 [tampermonkeyChromeScreenshot4]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey5.png "Tampermonkey Dashboard"
-[tampermonkeyForOpera]: ../wiki/Tampermonkey-for-Opera
-[tampermonkeyForAndroid]: ../wiki/Tampermonkey-for-Android
+[tampermonkeyForOpera]: Tampermonkey-for-Opera
+[tampermonkeyForAndroid]: Tampermonkey-for-Android

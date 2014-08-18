@@ -14,4 +14,4 @@ To run userscripts on Chrome, you normally need a manager extension such as Tamp
 [chromeBrowser]: https://www.google.com/chrome/browser/
 [wikipediaChrome]: http://www.wikipedia.org/wiki/Google_Chrome
 [chromeSupport]: https://support.google.com/chrome/
-[tampermonkeyForChrome]: ../wiki/Tampermonkey-for-Chrome
+[tampermonkeyForChrome]: Tampermonkey-for-Chrome

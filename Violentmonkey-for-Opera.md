@@ -52,7 +52,7 @@ Sometimes, when you use more than one userscript on the same web page, they need
 [oujsFavicon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/favicon16.png
 [oujs]: https://openuserjs.org/
 [violentMonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/violentmonkey_icon.png "Violent Monkey"
-[opera]: ../wiki/Opera
+[opera]: Opera
 [gera2ld]: https://github.com/gera2ld
 [operaAddons]: https://addons.opera.com/extensions/details/violent-monkey/
 [violentMonkeyOexWiki]: https://github.com/gera2ld/Violentmonkey-oex/wiki

@@ -15,4 +15,4 @@ Firefox was the first web browser to support userscripts, thanks to the developm
 [firefoxBrowser]: https://www.getfirefox.com/
 [wikipediaMozilla]: https://www.wikipedia.org/wiki/Mozilla
 [wikipediaFirefox]: https://www.wikipedia.org/wiki/Firefox
-[greasemonkeyForFirefox]: ../wiki/Greasemonkey-for-Firefox
+[greasemonkeyForFirefox]: Greasemonkey-for-Firefox
