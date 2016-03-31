@@ -35,7 +35,7 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 * Always use Link and image references and always at the bottom of the file.
 * Link and Image references should be camel-cased and always at the bottom of the file.
 * OUJS site wiki .md Links should not include the `.md`
-* All wiki pages must be in markdown format. Avoid using HTML markup.
+* All wiki pages must be centric with markdown format. Avoid using HTML markup whenever possible.
 * Pages should have a final newline at the end of the file
 * Make sure that header names generate the same bookmark fragment on OUJS as it does on GH.
 
