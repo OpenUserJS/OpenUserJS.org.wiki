@@ -25,46 +25,63 @@ To reduce security risks, most userscript managers let you control which website
 
 ### How do I get going?
 
-Find your web browser in the tables below, and follow the links to find out the options for making userscripts work on your computer.
+Find your web browser in the table below, and follow the links to find out the options for making userscripts work on your platform:
 
-#### Desktop
-
-Browser | Installation Method
----  | ---
-[Chrome][chrome] | [Tampermonkey][tampermonkeyForChrome], [Violentmonkey][violentmonkeyForChrome]
-[Chromium][chromium] | [Tampermonkey][tampermonkeyForChromium]
-[Edge][edge] | [Tampermonkey][tampermonkeyForEdge]
-[Firefox][firefox] | [Greasemonkey][greasemonkeyForFirefox], [Violentmonkey][violentmonkeyForFirefox]
-[Opera][opera] | [Violentmonkey][violentmonkeyForOpera]
-[Opera][opera] *(v15 and above only)* | [Tampermonkey][tampermonkeyForOpera]
-[QupZilla][qupzilla] | *(native support)*
-[SeaMonkey][seamonkey] | [Greasemonkey Port][greasemonkeyPortForSeaMonkey]
-
-#### Portable
-
-Browser | Installation Method
----  | ---
-[Android][android]| [Tampermonkey][tampermonkeyForAndroid]
-
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | [Android][android] | [&nbsp;iOS&nbsp;][ios] | [Linux][linux] | [&nbsp;macOS&nbsp;][macos] | [Windows][windows]
+--- | :---: | :---: | :---: | :---: | :---:
+&emsp; |
+**[Chrome][chrome]** | [Tampermonkey][tampermonkeyForAndroid] | &ndash; | [Tampermonkey][tampermonkeyForChrome], [Violentmonkey][violentmonkeyForChrome] | [Tampermonkey][tampermonkeyForChrome], [Violentmonkey][violentmonkeyForChrome] | [Tampermonkey][tampermonkeyForChrome], [Violentmonkey][violentmonkeyForChrome]
+&emsp; |
+**[Chromium][chromium]** | &ndash; | &ndash; | [Tampermonkey][tampermonkeyForChromium], [Violentmonkey][violentmonkeyForChromium] | [Tampermonkey][tampermonkeyForChromium], [Violentmonkey][violentmonkeyForChromium] | [Tampermonkey][tampermonkeyForChromium], [Violentmonkey][violentmonkeyForChromium]
+&emsp; |
+**[Edge][edge]** | &ndash; | &ndash; | &ndash; | &ndash; | [Tampermonkey][tampermonkeyForEdge]
+&emsp; |
+**[Falkon][falkon]** | &ndash; | &ndash; | [GreaseMonkey][falkon] | &ndash; | [GreaseMonkey][falkon]
+&emsp; |
+**[Firefox][firefox]** | [Greasemonkey][greasemonkeyForFirefox] | &ndash; | [Greasemonkey][greasemonkeyForFirefox], [Tampermonkey][tampermonkeyForFirefox], [Violentmonkey][violentmonkeyForFirefox] | [Greasemonkey][greasemonkeyForFirefox], [Tampermonkey][tampermonkeyForFirefox], [Violentmonkey][violentmonkeyForFirefox] | [Greasemonkey][greasemonkeyForFirefox], [Tampermonkey][tampermonkeyForFirefox], [Violentmonkey][violentmonkeyForFirefox]
+&emsp; |
+**[Opera][opera]** | &ndash; | &ndash; | [Tampermonkey][tampermonkeyForOpera], [Violentmonkey][violentmonkeyForOpera] | [Tampermonkey][tampermonkeyForOpera], [Violentmonkey][violentmonkeyForOpera] | [Tampermonkey][tampermonkeyForOpera], [Violentmonkey][violentmonkeyForOpera]
+&emsp; |
+**[Pale Moon][palemoon]** | &ndash; | &ndash; | [Greasemonkey &quot;Fork&quot;][palemoon] | &ndash; | [Greasemonkey &quot;Fork&quot;][palemoon]
+&emsp; |
+**[Safari][safari]** | &ndash; | &ndash; | &ndash; | [Tampermonkey][tampermonkeyForSafari] | &ndash;
+&emsp; |
+**[SeaMonkey][seamonkey]** | &ndash; | &ndash; | [Greasemonkey Port][greasemonkeyPortForSeaMonkey]| [Greasemonkey Port][greasemonkeyPortForSeaMonkey]| [Greasemonkey Port][greasemonkeyPortForSeaMonkey]
+&emsp; |
+**[Yandex Browser][yandexbrowser]** | [Tampermonkey][tampermonkeyForChromium], [Violentmonkey][violentmonkeyForChromium] | &ndash; | [Tampermonkey][tampermonkeyForChromium], [Violentmonkey][violentmonkeyForChromium] | [Tampermonkey][tampermonkeyForChromium], [Violentmonkey][violentmonkeyForChromium] | [Tampermonkey][tampermonkeyForChromium], [Violentmonkey][violentmonkeyForChromium]
 
 [githubFavicon]: https://assets-cdn.github.com/favicon.ico
 [oujsFavicon]: https://raw.githubusercontent.com/OpenUserJs/OpenUserJS.org/master/public/images/favicon16.png
+
 [greasemonkeyForFirefox]: Greasemonkey-for-Firefox
 [greasemonkeyPortForSeaMonkey]: Greasemonkey-Port-for-SeaMonkey
-[tampermonkeyForOpera]: Tampermonkey-for-Opera
+
+[tampermonkeyForAndroid]: Tampermonkey-for-Android
 [tampermonkeyForChrome]: Tampermonkey-for-Chrome
 [tampermonkeyForChromium]: Tampermonkey-for-Chromium
 [tampermonkeyForEdge]: Tampermonkey-for-Edge
-[tampermonkeyForAndroid]: Tampermonkey-for-Android
+[tampermonkeyForFirefox]: Tampermonkey-for-Firefox
+[tampermonkeyForOpera]: Tampermonkey-for-Opera
+[tampermonkeyForSafari]: Tampermonkey-for-Safari
+
 [violentmonkeyForChrome]: Violentmonkey-for-Chrome
+[violentmonkeyForChromium]: Violentmonkey-for-Chromium
 [violentmonkeyForFirefox]: Violentmonkey-for-Firefox
 [violentmonkeyForOpera]: Violentmonkey-for-Opera
+
 [android]: Android
+[ios]: iOS
+[linux]: Linux
+[macos]: macOS
+[windows]: Windows
+
 [chrome]: Chrome
 [chromium]: Chromium
 [edge]: Edge
+[falkon]: Falkon
 [firefox]: Firefox
 [opera]: Opera
-[qupzilla]: QupZilla
+[palemoon]: Pale-Moon
+[safari]: Safari
 [seamonkey]: SeaMonkey
-
+[yandexbrowser]: Yandex-Browser

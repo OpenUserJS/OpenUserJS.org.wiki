@@ -2,7 +2,7 @@
 
 ![Tampermonkey icon][tampermonkeyIcon]
 
-Tampermonkey is a userscript manager extension for [Android][Android], [Chrome][Chrome], [Chromium][Chromium], [Edge][Edge], [Opera][Opera], and other similar web browsers, written by Jan Biniok. There are also versions for [Android][tampermonkeyForAndroid], [Chrome][tampermonkeyForChrome], [Chromium][tampermonkeyForChromium], and [Opera][tampermonkeyForOpera].
+Tampermonkey is a userscript manager extension for [Android][android], [Chrome][Chrome], [Chromium][Chromium], [Edge][Edge], [Firefox][firefox], [Opera][Opera], [Safari][Safari], and other similar web browsers, written by Jan Biniok. There are also versions for [Android][tampermonkeyForAndroid], [Chrome][tampermonkeyForChrome], [Chromium][tampermonkeyForChromium], [Firefox][tamperMonkeyForFirefox], [Opera][tampermonkeyForOpera], and [Safari][tampermonkeyForSafari].
 
 ### Installing Tampermonkey
 
@@ -53,6 +53,7 @@ Sometimes, when you use more than one userscript on the same web page, they need
 * [Tampermonkey for Chrome][tampermonkeyForChrome]
 * [Tampermonkey for Chromium][tampermonkeyForChromium]
 * [Tampermonkey for Opera][tampermonkeyForOpera]
+* [Tampermonkey for Safari][tampermonkeyForSafari]
 
 <!-- # References -->
 
@@ -66,7 +67,9 @@ Sometimes, when you use more than one userscript on the same web page, they need
 [chrome]: Chrome
 [chromium]: Chromium
 [edge]: Edge
+[firefox]: Firefox
 [opera]: Opera
+[safari]: Safari
 
 <!-- ## .user.js engine external linkage -->
 [tampermonkeyIcon]: https://raw.githubusercontent.com/wiki/OpenUserJS/OpenUserJS.org/images/tampermonkey_icon.png "Tampermonkey"
@@ -83,4 +86,6 @@ Sometimes, when you use more than one userscript on the same web page, they need
 [tampermonkeyForAndroid]: Tampermonkey-for-Android
 [tampermonkeyForChrome]: Tampermonkey-for-Chrome
 [tampermonkeyForChromium]: Tampermonkey-for-Chromium
+[tampermonkeyForFirefox]: Tampermonkey-for-Firefox
 [tampermonkeyForOpera]: Tampermonkey-for-Opera
+[tampermonkeyForSafari]: Tampermonkey-for-Safari
