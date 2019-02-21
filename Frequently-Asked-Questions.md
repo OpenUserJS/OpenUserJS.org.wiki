@@ -41,7 +41,7 @@ var thisIsJavascript = "yahoo!";
 
 ... instead of:
 
-```
+``` ebnf
 var thisIsJavascript = "yahoo!";
 ```
 
@@ -87,12 +87,49 @@ body {
 }
 </pre>
 
+Example 4:
+
+<pre>
+``` console
+userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:4 ERROR: Execution of script 'My jQuery Script' failed! $(...).ready is not a function
+(anonymous) @ userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:3
+(anonymous) @ userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:5
+(anonymous) @ userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:983
+```
+</pre>
+
+... which renders as:
+``` console
+userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:4 ERROR: Execution of script 'My jQuery Script' failed! $(...).ready is not a function
+(anonymous) @ userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:3
+(anonymous) @ userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:5
+(anonymous) @ userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:983
+```
+
+... instead of:
+
+```
+userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:4 ERROR: Execution of script 'My jQuery Script' failed! $(...).ready is not a function
+(anonymous) @ userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:3
+(anonymous) @ userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:5
+(anonymous) @ userscript.html?id=01234567-89ab-cdef-0123-456789abcdef:983
+```
+
+
 
 The smaller the code snippet, or having a flawed Code snippet, the more likely it will automatically pick the wrong highlighting with unnamed code fences, **or worse no highlighting**... so it is best to recommend coercing a snippet to the correct type.
 
 ### Q: What is a good way to present a Code change to an Author?
 
-Presuming there isn't a referenced [SCM][wikipediaSCM], like GitHub in the [`@supportURL`][oujsUserBlockSupportURL],  behind the presentational script here you could utilize `git diff file.original file.changed > change.diff`.
+1. Edit the Authors script on the Source Code page and present a diff by clicking the button of the same name. This is usually the quickest way to present a smaller change if using OUJS only. Please do **not** post full script source in a discussion. Don't forget to add a code fence around it preferably a named fence of type `diff`.
+
+2. Optionally fork the persons script on their scripts Source Code page. You can refer to it in a discussion to help show what change you are proposing from the full, larger, presentational view on OUJS. Please do **not** post full script source in a discussion. Refer a link to it to have the Author look it over.
+
+3. Use GitHub, or other [SCM][wikipediaSCM] that shows the change. Use a markdown hyperlink in the discussion to point to the commit.
+
+4. If you have Linux or macOS you can utilize the `diff -u a.user.js b.user.js > change.diff` command line interface *(CLI)* directly. `a.user.js` being the original source code and `b.user.js` being the change. This will output a diff file that you can paste into a discussion.
+
+5. Use [git-scm][gitSCM]. You could utilize `git diff file.original file.changed > change.diff`. Git Bash *(similar to the `cmd` prompt terminology for Windows users)* is usually included and should also give you the direct `diff` command under Windows. More detailed usage can be found at [git documentation][gitSCMdoc].
 
 Take for example a simple `RFC 2606§3 - Hello, World!` script. Fixing any changes to the `file.changed` you could present the difference with a snippet in a code fence of type `diff` which renders like this:
 
@@ -151,7 +188,7 @@ A: Yes, use the raw source route like this in the UserScript metadata block:
 
 ... notice the **src**/**scripts** p.a.t.h/t.o instead of **install**.
 
-As an added advantage and incentive to utilizing this source route *(URL path)* with `@downloadURL` the "Too Many Requests" period is divided by a sweet factor. In other words this route is currently "less" managed than the install route. This UserScript metadata block key is not currently required but highly encouraged especially due to faulty .user.js engine updaters.
+The `@downloadURL` UserScript metadata block key is not currently required but highly encouraged especially due to potential faulty .user.js engine updaters.
 
 [greasemonkeyForFirefox]: Greasemonkey-for-Firefox
 [metaJSExample]: https://openuserjs.org/meta/Marti/oujs_-_Meta_View.meta.js
@@ -162,4 +199,5 @@ As an added advantage and incentive to utilizing this source route *(URL path)* 
 [oujsAbout]: https://openuserjs.org/about
 [JSONHomepage]: http://json.org/
 [wikipediaSCM]: https://www.wikipedia.org/wiki/Version_control
-[oujsUserBlockSupportURL]: http://openuserjs.org/user/add/scripts#user-block-supporturl
+[gitSCM]: https://git-scm.com/
+[gitSCMdoc]: https://git-scm.com/doc

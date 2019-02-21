@@ -62,7 +62,7 @@ $ cd falkon
 $ # Cleanup build directory if needed for cmake pitfalls
 $ rm -Rf build
 $ # Switches for cmake do not always work so use native environment variable
-$ export CMAKE_PREFIX_PATH=/opt/Qt/5.10.1/gcc_64/
+$ export CMAKE_PREFIX_PATH=/opt/Qt/5.11.1/gcc_64/
 $ # Ensure folder exists and change into it
 $ mkdir build && cd build
 $ # Similar to `qmake` and `./configure`... note the dot dot is required
@@ -88,7 +88,6 @@ Patches are usually submitted by using `$ git diff > mypatch.diff` to KDE.
 * [Falkon on Wikipedia][wikipediaFalkon]
 
 
-* [Get QupZilla *(discontinued)*][qupzillaBrowser]
 * [QupZilla Issue Tracker *(archived)*][qupzillaIssueTracker]
 
 [githubFavicon]: https://assets-cdn.github.com/favicon.ico
@@ -109,5 +108,4 @@ Patches are usually submitted by using `$ git diff > mypatch.diff` to KDE.
 [falkonGHMirror]: https://github.com/KDE/falkon
 [wikipediaFalkon]: https://www.wikipedia.org/wiki/Falkon
 
-[qupzillaBrowser]: http://qupzilla.com/
 [qupzillaIssueTracker]: https://github.com/QupZilla/qupzilla/issues
