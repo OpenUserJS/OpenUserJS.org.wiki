@@ -28,6 +28,12 @@ Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 ## Some Title
 ```
 
+* Second line may be an optional HTML `img` tag with the `src` attribute first for use with the right aligned page icon at 128px by 128px, e.g.:
+
+```
+<img src="…" width="128" height="128" align="right">
+```
+
 * Always use h2 through h6 and never use h1.
 
 * Images should always go in the images subfolder and **never** attached.
