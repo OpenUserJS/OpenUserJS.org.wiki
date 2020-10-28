@@ -2,6 +2,12 @@
 
 Welcome to the ![icon][oujsFavicon] OpenUserJS.org *(OUJS)* wiki!
 
+### Linkage on OpenUserJS.org
+
+If you prefer to read a possibly more up to date version please link to one of the following URLs on your script homepage:
+* https://openuserjs.org/about
+* https://openuserjs.org/about/Userscript-Beginners-HOWTO
+
 ### Guidelines for Contributing
 
 * Please **do** use absolute urls for GitHub references other than OUJS. Use document filename page only references for OUJS with no path. Do **not** use wiki urls e.g.
